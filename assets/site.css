@@ -282,10 +282,12 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .influence-figure img { width: 100%; height: auto; }
 .influence > p { margin-top: 10px; line-height: 1.7; }
 .influence blockquote { margin: 24px 0 0; color: var(--muted); font-size: var(--about-copy-size); font-style: normal; line-height: 1.7; text-decoration: underline dashed #c7c2b9; text-underline-offset: 4px; }
+.influence blockquote a, .influence-work a { text-decoration: none; }
+.influence-work a:hover { text-decoration: underline; }
 .influence > .influence-speaker { margin-top: 4px; color: var(--muted); font-size: 12px; }
 .influence-review { margin-top: 27px; font-size: var(--about-copy-size); line-height: 1.75; }
 .about-gear { list-style: none; margin: 12px 0 0; padding: 0; color: var(--muted); line-height: 1.8; }
-.about-gear:is(.with-logos, .text-only) {
+.about-gear.with-logos {
   display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 16px;
   border-top: 1px solid #e5e0d7; padding-top: 30px; line-height: 1.5; text-align: center;
 }
@@ -294,7 +296,7 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .gear-apple { height: 32px; }
 .gear-nikkor { height: 15px; }
 @media (max-width: 600px) {
-  .about-gear:is(.with-logos, .text-only) { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; text-align: left; }
+  .about-gear.with-logos { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; text-align: left; }
   .with-logos li { grid-template: auto / 72px 1fr; gap: 20px; }
   .with-logos span { justify-self: start; }
 }
