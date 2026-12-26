@@ -4,6 +4,6 @@ Behind a camera there is room for only one pair of eyes, and the shutter is for 
 
 This is a visual diary of my travels. I take pictures to remember where I went and what made me pause. Thank you for spending a little time here.
 
-[View my pieces](https://heliossoong.github.io/photography/)
+[Take the route →](https://heliossoong.github.io/photography/)
 
 [![Sunset over the hillside houses of Manarola, Italy](media/photo-756f6ff44b86-1600.webp)](https://heliossoong.github.io/photography/en/series/italy/)
