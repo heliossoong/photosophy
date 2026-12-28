@@ -266,13 +266,9 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .about-intro:first-child { margin-top: 0; }
 .about-intro:lang(en) { line-height: 1.6; }
 .about:lang(en) :is(.about-intro, blockquote, .influence-review p):lang(en) {
-  max-inline-size: 34em;
   text-align: start;
   -webkit-hyphens: none;
   hyphens: none;
-}
-@media (min-width: 601px) {
-  .about-intro:lang(en) { text-wrap: balance; }
 }
 .about-quote { margin-top: 27px; color: var(--muted); }
 .about-quote blockquote { margin: 0; font-size: var(--about-copy-size); font-style: normal; text-decoration: underline dashed #c7c2b9; text-underline-offset: 4px; }
