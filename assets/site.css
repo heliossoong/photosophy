@@ -301,6 +301,8 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .gear-apple { height: 32px; }
 .gear-nikkor { height: 15px; }
 @media (max-width: 600px) {
+  .about-intro:lang(en) { text-wrap: wrap; }
+  .about-intro-tail { white-space: nowrap; }
   .about-gear.with-logos { grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 24px; padding-top: 24px; text-align: left; }
   .with-logos li { grid-template: auto / 72px minmax(0, 1fr); gap: 20px; }
   .with-logos span { justify-self: start; }
