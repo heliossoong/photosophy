@@ -1,7 +1,7 @@
 # My Photosophy
 
 <p align="center">
-攝影是偉大的發明，
+攝影是偉大的發明，<br>
 是眼睛加上記憶，<br>
 是生活日常加上一點不尋常，<br>
 是讓每一次，<br>
