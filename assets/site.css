@@ -265,6 +265,10 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .about-intro { margin-top: 1.2em; font: 300 var(--about-copy-size)/1.8 var(--sans); white-space: pre-line; text-wrap: pretty; }
 .about-intro:first-child { margin-top: 0; }
 .about-intro:lang(en) { line-height: 1.6; }
+.about:lang(en) :is(.about-intro, blockquote, .influence-review p):lang(en) {
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
 .about-quote { margin-top: 27px; color: var(--muted); }
 .about-quote blockquote { margin: 0; font-size: var(--about-copy-size); font-style: normal; text-decoration: underline dashed #c7c2b9; text-underline-offset: 4px; }
 .about-quote figcaption, .about-photo figcaption { padding-top: 5px; color: var(--muted); font-size: 12px; }
@@ -296,8 +300,9 @@ figcaption, .viewer-caption { padding-top: 9px; }
 .gear-apple { height: 32px; }
 .gear-nikkor { height: 15px; }
 @media (max-width: 600px) {
-  .about-gear.with-logos { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; text-align: left; }
-  .with-logos li { grid-template: auto / 72px 1fr; gap: 20px; }
+  .about:lang(en) :is(.about-intro, blockquote, .influence-review p):lang(en) { text-align: start; }
+  .about-gear.with-logos { grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 24px; padding-top: 24px; text-align: left; }
+  .with-logos li { grid-template: auto / 72px minmax(0, 1fr); gap: 20px; }
   .with-logos span { justify-self: start; }
 }
 .about-note { margin-top: 17px; color: var(--muted); white-space: pre-line; }
